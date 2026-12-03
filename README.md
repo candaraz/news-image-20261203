@@ -2,6 +2,7 @@
 
 [![Competition](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/c/news-image-20261203)
 [![Reward](https://make.fun/badge/news-image-20261203/candaraz/news-image-20261203/reward.svg)](https://make.fun/c/news-image-20261203)
+[![Rank](https://make.fun/badge/news-image-20261203/candaraz/news-image-20261203/rank.svg)](https://make.fun/c/news-image-20261203)
 
 One image that sums up the world news of **Thursday 3 December 2026**: a dense newspaper front page, "THE WORLD TODAY", with 42 stories from every continent.
 
